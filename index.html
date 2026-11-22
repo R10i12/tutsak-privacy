@@ -56,6 +56,7 @@
 
     <h2>What is processed, and why</h2>
     <p><strong>Multiplayer:</strong> To connect players, your in-game name (your Steam display name), room and game state, and your IP address pass through Photon (Exit Games). Other players in your session can see your name. We do not keep this data ourselves.</p>
+    <p><strong>Steam sign-in check:</strong> When you connect, the game sends a one-time Steam ticket through Photon to a small check we run on Cloudflare Workers. It asks Steam whether you own Tutsak or the Tutsak Demo and gets back your Steam ID, which becomes your player ID for that session. We do not store the ticket or your Steam ID.</p>
     <p><strong>Voice chat (optional):</strong> Your microphone is off until you turn it on. Your voice then travels live through Photon to players in your session. Recent audio may be held briefly in your device's memory for in-game effects, such as creatures reacting to or imitating sounds. It is not written to a file and is discarded when you leave the session or close the game.</p>
     <p><strong>Blink detection (optional):</strong> This feature is off by default and asks for your consent before it starts. Camera frames are processed only on your device to work out whether your eyes are open or closed. Images and video are not saved or sent anywhere. The feature does not identify you. Turning it off or closing the game stops camera access.</p>
     <p><strong>Steam:</strong> Steam handles purchases, your account, achievements, invites, your status in the friends list and cloud saves (including your in-game level). See <a href="https://store.steampowered.com/privacy_agreement/" target="_blank">Steam's Privacy Policy</a>.</p>
@@ -67,7 +68,7 @@
     <p>We rely on what is needed to provide the game you asked to play (multiplayer) and on your consent (camera, microphone). You can withdraw consent at any time by turning the feature off.</p>
 
     <h2>Transfers outside your country</h2>
-    <p>Photon, Steam and Discord are international services, so data may be processed outside your country, including in the United States and the European Union. See <a href="https://www.photonengine.com/terms/privacyandcookiepolicy" target="_blank">Photon's Privacy Policy</a>.</p>
+    <p>Photon, Cloudflare, Steam and Discord are international services, so data may be processed outside your country, including in the United States and the European Union. See <a href="https://www.photonengine.com/terms/privacyandcookiepolicy" target="_blank">Photon's Privacy Policy</a> and <a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare's Privacy Policy</a>.</p>
 
     <h2>How long data is kept</h2>
     <p>We do not store gameplay, voice or camera data. Emails are kept only as long as needed to handle your request. Steam, Discord and Photon keep data according to their own policies.</p>
@@ -95,6 +96,7 @@
 
     <h2>Hangi veriler, neden işlenir</h2>
     <p><strong>Çok oyunculu:</strong> Oyuncuları bağlamak için oyun içi adın (Steam görünen adın), oda ve oyun durumu ile IP adresin Photon (Exit Games) üzerinden geçer. Oturumdaki diğer oyuncular adını görebilir. Bu verileri biz saklamayız.</p>
+    <p><strong>Steam giriş kontrolü:</strong> Bağlanırken oyun, tek kullanımlık bir Steam biletini Photon üzerinden Cloudflare Workers'ta çalışan küçük bir kontrolümüze gönderir. Bu kontrol Steam'e Tutsak'a veya Tutsak Demo'ya sahip olup olmadığını sorar ve Steam kimliğini alır; bu kimlik o oturumda oyuncu kimliğin olur. Bileti ve Steam kimliğini saklamayız.</p>
     <p><strong>Sesli sohbet (isteğe bağlı):</strong> Mikrofonun sen açana kadar kapalıdır. Açınca sesin Photon üzerinden oturumdaki oyunculara canlı iletilir. Yaratıkların seslere tepki vermesi veya sesleri taklit etmesi gibi oyun içi etkiler için son sesler kısa süre cihazının belleğinde tutulabilir. Bunlar dosyaya yazılmaz; oturumdan ayrılınca veya oyunu kapatınca silinir.</p>
     <p><strong>Göz kırpma algılama (isteğe bağlı):</strong> Bu özellik varsayılan olarak kapalıdır ve başlamadan önce onayını ister. Kamera kareleri, gözlerinin açık mı kapalı mı olduğunu anlamak için yalnızca cihazında işlenir. Görüntü ve video kaydedilmez, hiçbir yere gönderilmez. Özellik kimliğini belirlemez. Özelliği kapatınca veya oyundan çıkınca kamera erişimi sona erer.</p>
     <p><strong>Steam:</strong> Satın alma, hesabın, başarımlar, davetler, arkadaş listesindeki durumun ve bulut kayıtları (oyun içi seviyen dahil) Steam tarafından yürütülür. Bkz. <a href="https://store.steampowered.com/privacy_agreement/" target="_blank">Steam Gizlilik Politikası</a>.</p>
@@ -106,7 +108,7 @@
     <p>Oynamak istediğin oyunun sunulması için gerekli işlemlere (çok oyunculu) ve açık rızana (kamera, mikrofon) dayanırız. Özelliği kapatarak rızanı istediğin zaman geri alabilirsin.</p>
 
     <h2>Yurt dışına aktarım</h2>
-    <p>Photon, Steam ve Discord uluslararası servislerdir; bu nedenle veriler ABD ve Avrupa Birliği dahil yurt dışında işlenebilir. Bkz. <a href="https://www.photonengine.com/terms/privacyandcookiepolicy" target="_blank">Photon Gizlilik Politikası</a>.</p>
+    <p>Photon, Cloudflare, Steam ve Discord uluslararası servislerdir; bu nedenle veriler ABD ve Avrupa Birliği dahil yurt dışında işlenebilir. Bkz. <a href="https://www.photonengine.com/terms/privacyandcookiepolicy" target="_blank">Photon Gizlilik Politikası</a> ve <a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Cloudflare Gizlilik Politikası</a>.</p>
 
     <h2>Saklama süresi</h2>
     <p>Oyun, ses veya kamera verisi saklamayız. Mailler yalnızca talebini sonuçlandırmak için gereken süre kadar tutulur. Steam, Discord ve Photon verileri kendi politikalarına göre saklar.</p>
